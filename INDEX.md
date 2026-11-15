@@ -1,9 +1,9 @@
 # 📋 專案快速索引
 
-共收錄 169 個專案，最後更新於 2026-11-08
+共收錄 180 個專案，最後更新於 2026-11-15
 
 
-## 辦公室應用（19）
+## 辦公室應用（22）
 
 | 專案 | 版本 | 作者最後更新 | 快速連結 |
 |---|---|---|---|
@@ -12,10 +12,12 @@
 | aurelio-finance | - | 2026-10-11 | [辦公室應用/aurelio-finance](辦公室應用/aurelio-finance) |
 | cadcraft | v0.5.0 | 2026-10-11 | [辦公室應用/cadcraft](辦公室應用/cadcraft) |
 | Compositor | v1.0.4 | 2026-09-18 | [辦公室應用/Compositor](辦公室應用/Compositor) |
+| developer-roadmap | 4.0 | 2023-01-05 | [辦公室應用/developer-roadmap](辦公室應用/developer-roadmap) |
 | free-my-tv | v1.2.0 | 2026-10-24 | [辦公室應用/free-my-tv](辦公室應用/free-my-tv) |
 | FreeDomain | - | 2026-08-12 | [辦公室應用/FreeDomain](辦公室應用/FreeDomain) |
 | global-law | zambia/national/acts/law/act-2025-13 | 2026-11-01 | [辦公室應用/global-law](辦公室應用/global-law) |
 | gridcraft | v0.5.0 | 2026-10-10 | [辦公室應用/gridcraft](辦公室應用/gridcraft) |
+| HolyArrs | 1.1.4 | 2026-11-14 | [辦公室應用/HolyArrs](辦公室應用/HolyArrs) |
 | human-atlas | - | 2026-09-05 | [辦公室應用/human-atlas](辦公室應用/human-atlas) |
 | itsgiving | - | 2026-09-08 | [辦公室應用/itsgiving](辦公室應用/itsgiving) |
 | Mac-Duo | dev | 2026-09-12 | [辦公室應用/Mac-Duo](辦公室應用/Mac-Duo) |
@@ -25,35 +27,39 @@
 | oc-english | - | 2026-09-05 | [辦公室應用/oc-english](辦公室應用/oc-english) |
 | wordcraft | v0.5.0 | 2026-10-11 | [辦公室應用/wordcraft](辦公室應用/wordcraft) |
 | workout-guide | v1.0.0 | 2026-08-24 | [辦公室應用/workout-guide](辦公室應用/workout-guide) |
+| yogurt | v0.3.18 | 2026-11-14 | [辦公室應用/yogurt](辦公室應用/yogurt) |
 | youtube-music | v1.0.0 | 2026-08-11 | [辦公室應用/youtube-music](辦公室應用/youtube-music) |
 
-## 寫程式（60）
+## 寫程式（64）
 
 | 專案 | 版本 | 作者最後更新 | 快速連結 |
 |---|---|---|---|
 | anti-slop | - | 2026-08-14 | [寫程式/anti-slop](寫程式/anti-slop) |
 | awesome | - | 2026-09-02 | [寫程式/awesome](寫程式/awesome) |
-| awesome-python | - | 2026-11-06 | [寫程式/awesome-python](寫程式/awesome-python) |
+| awesome-python | - | 2026-11-14 | [寫程式/awesome-python](寫程式/awesome-python) |
 | awesome-selfhosted | 1.0.0 | 2023-08-22 | [寫程式/awesome-selfhosted](寫程式/awesome-selfhosted) |
 | bank-sampah | - | 2026-09-11 | [寫程式/bank-sampah](寫程式/bank-sampah) |
 | BRUTAL | - | 2026-10-16 | [寫程式/BRUTAL](寫程式/BRUTAL) |
+| build-your-own-x | - | 2026-11-08 | [寫程式/build-your-own-x](寫程式/build-your-own-x) |
 | CCBaga | v0.2.48 | 2026-10-15 | [寫程式/CCBaga](寫程式/CCBaga) |
 | cn | cn@0.2.5 | 2026-09-04 | [寫程式/cn](寫程式/cn) |
 | coding-interview-university | - | 2026-11-07 | [寫程式/coding-interview-university](寫程式/coding-interview-university) |
 | d2r-mobile | v1.0.18 | 2026-10-17 | [寫程式/d2r-mobile](寫程式/d2r-mobile) |
 | deploy-vercel | - | 2026-08-18 | [寫程式/deploy-vercel](寫程式/deploy-vercel) |
-| developer-roadmap | 4.0 | 2023-01-05 | [寫程式/developer-roadmap](寫程式/developer-roadmap) |
 | disktree | v0.10.1 | 2026-09-25 | [寫程式/disktree](寫程式/disktree) |
 | dlssg_for_sm86 | - | 2026-09-10 | [寫程式/dlssg_for_sm86](寫程式/dlssg_for_sm86) |
 | dsh-deep-whale | - | 2026-08-15 | [寫程式/dsh-deep-whale](寫程式/dsh-deep-whale) |
+| Erosion-CN | v0.9.1 | 2026-11-12 | [寫程式/Erosion-CN](寫程式/Erosion-CN) |
 | eve-software-factory-template | - | 2026-08-14 | [寫程式/eve-software-factory-template](寫程式/eve-software-factory-template) |
 | everything | - | 2026-10-17 | [寫程式/everything](寫程式/everything) |
 | fairplay-decrypt | - | 2026-10-24 | [寫程式/fairplay-decrypt](寫程式/fairplay-decrypt) |
 | fermats-last-theorem | - | 2026-09-04 | [寫程式/fermats-last-theorem](寫程式/fermats-last-theorem) |
+| FFmpeg-GUI-Editor-Windows | 1.6.5 | 2026-11-13 | [寫程式/FFmpeg-GUI-Editor-Windows](寫程式/FFmpeg-GUI-Editor-Windows) |
 | floorplan-3d | - | 2026-10-02 | [寫程式/floorplan-3d](寫程式/floorplan-3d) |
-| free-programming-books | - | 2026-11-07 | [寫程式/free-programming-books](寫程式/free-programming-books) |
-| freeCodeCamp | - | 2026-11-06 | [寫程式/freeCodeCamp](寫程式/freeCodeCamp) |
+| free-programming-books | - | 2026-11-12 | [寫程式/free-programming-books](寫程式/free-programming-books) |
+| freeCodeCamp | - | 2026-11-14 | [寫程式/freeCodeCamp](寫程式/freeCodeCamp) |
 | fsearch | - | 2026-10-10 | [寫程式/fsearch](寫程式/fsearch) |
+| GestaltX | v1.1.1 | 2026-11-13 | [寫程式/GestaltX](寫程式/GestaltX) |
 | hackios-xnu-kernel | v0.1.0 | 2026-10-24 | [寫程式/hackios-xnu-kernel](寫程式/hackios-xnu-kernel) |
 | hatchzip | v0.1.3 | 2026-10-24 | [寫程式/hatchzip](寫程式/hatchzip) |
 | HGhub | v1.1.0 | 2026-11-05 | [寫程式/HGhub](寫程式/HGhub) |
@@ -63,6 +69,7 @@
 | laya | v0.3.3 | 2026-09-19 | [寫程式/laya](寫程式/laya) |
 | linux | v7.2 | 2026-08-29 | [寫程式/linux](寫程式/linux) |
 | m3e-canvas | - | 2026-09-06 | [寫程式/m3e-canvas](寫程式/m3e-canvas) |
+| mkw-recomp | v0.1.11 | 2026-11-14 | [寫程式/mkw-recomp](寫程式/mkw-recomp) |
 | muse-gadget-sdk | - | 2026-10-03 | [寫程式/muse-gadget-sdk](寫程式/muse-gadget-sdk) |
 | NavierStokesAndEuler | - | 2026-09-10 | [寫程式/NavierStokesAndEuler](寫程式/NavierStokesAndEuler) |
 | nvidia-macos-driver | v1.11.0 | 2026-10-11 | [寫程式/nvidia-macos-driver](寫程式/nvidia-macos-driver) |
@@ -76,7 +83,7 @@
 | polyledger | - | 2026-09-02 | [寫程式/polyledger](寫程式/polyledger) |
 | print-my-profile-pic | - | 2026-10-29 | [寫程式/print-my-profile-pic](寫程式/print-my-profile-pic) |
 | project-based-learning | - | 2026-10-12 | [寫程式/project-based-learning](寫程式/project-based-learning) |
-| public-apis | - | 2026-11-07 | [寫程式/public-apis](寫程式/public-apis) |
+| public-apis | - | 2026-11-13 | [寫程式/public-apis](寫程式/public-apis) |
 | Python | - | 2026-08-03 | [寫程式/Python](寫程式/Python) |
 | react | v19.2.8 | 2026-07-21 | [寫程式/react](寫程式/react) |
 | REDox | v1.0.0 | 2026-10-01 | [寫程式/REDox](寫程式/REDox) |
@@ -92,14 +99,16 @@
 | vanity-eth | - | 2026-08-21 | [寫程式/vanity-eth](寫程式/vanity-eth) |
 | walgit | - | 2026-08-27 | [寫程式/walgit](寫程式/walgit) |
 
-## AI Skill（43）
+## AI Skill（46）
 
 | 專案 | 版本 | 作者最後更新 | 快速連結 |
 |---|---|---|---|
 | 3d-model-anything | - | 2026-10-22 | [AI Skill/3d-model-anything](AI%20Skill/3d-model-anything) |
 | ai-pose-gallery-zh | - | 2026-10-31 | [AI Skill/ai-pose-gallery-zh](AI%20Skill/ai-pose-gallery-zh) |
+| ANR | FG-V.B18 | 2026-11-14 | [AI Skill/ANR](AI%20Skill/ANR) |
 | anything2explainer | - | 2026-09-12 | [AI Skill/anything2explainer](AI%20Skill/anything2explainer) |
 | book-to-skill | - | 2026-08-14 | [AI Skill/book-to-skill](AI%20Skill/book-to-skill) |
+| chat-demo | v0.1.1 | 2026-11-13 | [AI Skill/chat-demo](AI%20Skill/chat-demo) |
 | chatbot-template | - | 2026-08-11 | [AI Skill/chatbot-template](AI%20Skill/chatbot-template) |
 | claude-opus-5-5-demo | - | 2026-09-23 | [AI Skill/claude-opus-5-5-demo](AI%20Skill/claude-opus-5-5-demo) |
 | claudish-to-english | assets | 2026-08-11 | [AI Skill/claudish-to-english](AI%20Skill/claudish-to-english) |
@@ -130,6 +139,7 @@
 | sand3d | v1.6.3 | 2026-11-06 | [AI Skill/sand3d](AI%20Skill/sand3d) |
 | screenwriting-skills | - | 2026-09-12 | [AI Skill/screenwriting-skills](AI%20Skill/screenwriting-skills) |
 | SemIf | - | 2026-09-19 | [AI Skill/SemIf](AI%20Skill/SemIf) |
+| supermimic | - | 2026-11-11 | [AI Skill/supermimic](AI%20Skill/supermimic) |
 | tensorflow | v2.21.0 | 2026-03-06 | [AI Skill/tensorflow](AI%20Skill/tensorflow) |
 | undress-service | - | 2026-09-02 | [AI Skill/undress-service](AI%20Skill/undress-service) |
 | universal-modder | - | 2026-09-30 | [AI Skill/universal-modder](AI%20Skill/universal-modder) |
@@ -140,11 +150,12 @@
 | WeMM-Embedding | - | 2026-08-28 | [AI Skill/WeMM-Embedding](AI%20Skill/WeMM-Embedding) |
 | yomiyasu | v1.0.5 | 2026-10-03 | [AI Skill/yomiyasu](AI%20Skill/yomiyasu) |
 
-## AI Agent（47）
+## AI Agent（48）
 
 | 專案 | 版本 | 作者最後更新 | 快速連結 |
 |---|---|---|---|
 | agent-autoloop | v1.6.3 | 2026-11-07 | [AI Agent/agent-autoloop](AI%20Agent/agent-autoloop) |
+| agentes-chat | desktop-v0.8.8 | 2026-11-14 | [AI Agent/agentes-chat](AI%20Agent/agentes-chat) |
 | AIHOT | - | 2026-10-03 | [AI Agent/AIHOT](AI%20Agent/AIHOT) |
 | ARTEX | v0.3.15 | 2026-10-10 | [AI Agent/ARTEX](AI%20Agent/ARTEX) |
 | awesome-dsh-plugin | - | 2026-08-15 | [AI Agent/awesome-dsh-plugin](AI%20Agent/awesome-dsh-plugin) |
@@ -176,18 +187,18 @@
 | Mika | v0.1.27 | 2026-10-31 | [AI Agent/Mika](AI%20Agent/Mika) |
 | NanoJev | - | 2026-09-17 | [AI Agent/NanoJev](AI%20Agent/NanoJev) |
 | OpenBot | v0.0.4 | 2026-08-22 | [AI Agent/OpenBot](AI%20Agent/OpenBot) |
-| openclaw | v2026.11.1 | 2026-11-05 | [AI Agent/openclaw](AI%20Agent/openclaw) |
+| openclaw | v2026.11.3 | 2026-11-10 | [AI Agent/openclaw](AI%20Agent/openclaw) |
 | opencode | v1.18.18 | 2026-08-13 | [AI Agent/opencode](AI%20Agent/opencode) |
 | OpenDots | - | 2026-10-02 | [AI Agent/OpenDots](AI%20Agent/OpenDots) |
 | OpenMausBot | - | 2026-08-14 | [AI Agent/OpenMausBot](AI%20Agent/OpenMausBot) |
 | pi-from-scratch | - | 2026-08-12 | [AI Agent/pi-from-scratch](AI%20Agent/pi-from-scratch) |
 | PRAXIST | 0.5.0 | 2026-08-28 | [AI Agent/PRAXIST](AI%20Agent/PRAXIST) |
-| rea | rea-agents-6.8.0 | 2026-10-25 | [AI Agent/rea](AI%20Agent/rea) |
+| rea | rea-agents-6.9.0 | 2026-11-12 | [AI Agent/rea](AI%20Agent/rea) |
 | REA-Prompts | - | 2026-10-21 | [AI Agent/REA-Prompts](AI%20Agent/REA-Prompts) |
 | reelmimic | - | 2026-10-02 | [AI Agent/reelmimic](AI%20Agent/reelmimic) |
 | skills | v1.3.2 | 2026-10-29 | [AI Agent/skills](AI%20Agent/skills) |
 | sprix-sage-router | v0.1.0 | 2026-08-21 | [AI Agent/sprix-sage-router](AI%20Agent/sprix-sage-router) |
-| superpowers | v7.0.1 | 2026-10-21 | [AI Agent/superpowers](AI%20Agent/superpowers) |
+| superpowers | v7.0.2 | 2026-11-03 | [AI Agent/superpowers](AI%20Agent/superpowers) |
 | unreal-agent | v0.2.0 | 2026-09-23 | [AI Agent/unreal-agent](AI%20Agent/unreal-agent) |
 | vork | v0.2.0 | 2026-11-07 | [AI Agent/vork](AI%20Agent/vork) |
 | WeChat-AI | v0.12.0 | 2026-08-13 | [AI Agent/WeChat-AI](AI%20Agent/WeChat-AI) |
