@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-15",
+  "date": "2026-11-22",
   "repos": {
     "nilbuild/developer-roadmap": {
-      "pushed_at": "2026-11-13T09:05:33Z",
+      "pushed_at": "2026-11-20T16:39:22Z",
       "local_path": "辦公室應用/developer-roadmap/README.md",
       "name": "developer-roadmap",
       "category": "辦公室應用",
@@ -11,43 +11,43 @@
       "author_updated": "2023-01-05"
     },
     "public-apis/public-apis": {
-      "pushed_at": "2026-11-13T17:59:59Z",
+      "pushed_at": "2026-11-20T19:42:29Z",
       "local_path": "寫程式/public-apis/README.md",
       "name": "public-apis",
       "category": "寫程式",
       "original_url": "https://github.com/public-apis/public-apis",
       "version_tag": null,
-      "author_updated": "2026-11-13"
+      "author_updated": "2026-11-20"
     },
     "freeCodeCamp/freeCodeCamp": {
-      "pushed_at": "2026-11-14T13:40:45Z",
+      "pushed_at": "2026-11-21T11:22:25Z",
       "local_path": "寫程式/freeCodeCamp/README.md",
       "name": "freeCodeCamp",
       "category": "寫程式",
       "original_url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "version_tag": null,
-      "author_updated": "2026-11-14"
+      "author_updated": "2026-11-21"
     },
     "EbookFoundation/free-programming-books": {
-      "pushed_at": "2026-11-12T18:46:04Z",
+      "pushed_at": "2026-11-21T23:51:56Z",
       "local_path": "寫程式/free-programming-books/README.md",
       "name": "free-programming-books",
       "category": "寫程式",
       "original_url": "https://github.com/EbookFoundation/free-programming-books",
       "version_tag": null,
-      "author_updated": "2026-11-12"
+      "author_updated": "2026-11-21"
     },
     "vinta/awesome-python": {
-      "pushed_at": "2026-11-14T17:06:55Z",
+      "pushed_at": "2026-11-17T10:02:01Z",
       "local_path": "寫程式/awesome-python/README.md",
       "name": "awesome-python",
       "category": "寫程式",
       "original_url": "https://github.com/vinta/awesome-python",
       "version_tag": null,
-      "author_updated": "2026-11-14"
+      "author_updated": "2026-11-17"
     },
     "awesome-selfhosted/awesome-selfhosted": {
-      "pushed_at": "2026-11-07T11:49:42Z",
+      "pushed_at": "2026-11-17T17:21:32Z",
       "local_path": "寫程式/awesome-selfhosted/README.md",
       "name": "awesome-selfhosted",
       "category": "寫程式",
@@ -110,13 +110,13 @@
       "original_url": "https://github.com/antirez/h3.c"
     },
     "openclaw/openclaw": {
-      "pushed_at": "2026-11-15T01:31:23Z",
+      "pushed_at": "2026-11-22T01:54:27Z",
       "local_path": "AI Agent/openclaw/README.md",
       "name": "openclaw",
       "category": "AI Agent",
       "original_url": "https://github.com/openclaw/openclaw",
-      "version_tag": "v2026.11.3",
-      "author_updated": "2026-11-10"
+      "version_tag": "v2026.11.6",
+      "author_updated": "2026-11-19"
     },
     "obra/superpowers": {
       "pushed_at": "2026-11-03T23:24:58Z",
@@ -272,10 +272,10 @@
       "author_updated": "2026-08-15"
     },
     "mattpocock/skills": {
-      "pushed_at": "2026-11-13T12:30:31Z",
-      "local_path": "AI Agent/skills/README.md",
+      "pushed_at": "2026-11-19T13:35:13Z",
+      "local_path": "AI Skill/skills/README.md",
       "name": "skills",
-      "category": "AI Agent",
+      "category": "AI Skill",
       "original_url": "https://github.com/mattpocock/skills",
       "version_tag": "v1.3.2",
       "author_updated": "2026-10-29"
@@ -1226,13 +1226,13 @@
       "author_updated": "2026-10-15"
     },
     "morluto/rea": {
-      "pushed_at": "2026-11-15T01:27:06Z",
+      "pushed_at": "2026-11-22T01:55:53Z",
       "local_path": "AI Agent/rea/README.md",
       "name": "rea",
       "category": "AI Agent",
       "original_url": "https://github.com/morluto/rea",
-      "version_tag": "rea-agents-6.9.0",
-      "author_updated": "2026-11-12"
+      "version_tag": "rea-agents-6.10.1",
+      "author_updated": "2026-11-20"
     },
     "onehumanbeing/esp32-iphone-agent": {
       "pushed_at": "2026-10-17T12:35:10Z",
@@ -1541,13 +1541,13 @@
       "author_updated": "2026-11-14"
     },
     "codecrafters-io/build-your-own-x": {
-      "pushed_at": "2026-11-08T16:38:15Z",
+      "pushed_at": "2026-11-19T05:32:02Z",
       "local_path": "寫程式/build-your-own-x/README.md",
       "name": "build-your-own-x",
       "category": "寫程式",
       "original_url": "https://github.com/codecrafters-io/build-your-own-x",
       "version_tag": null,
-      "author_updated": "2026-11-08"
+      "author_updated": "2026-11-19"
     },
     "huamidev/GestaltX": {
       "pushed_at": "2026-11-14T09:27:55Z",
@@ -1620,6 +1620,96 @@
       "original_url": "https://github.com/agentes-chat/agentes-chat",
       "version_tag": "desktop-v0.8.8",
       "author_updated": "2026-11-14"
+    },
+    "krisgfx9/Wireless-Device-Battery-Monitor": {
+      "pushed_at": "2026-11-22T01:55:30Z",
+      "local_path": "辦公室應用/Wireless-Device-Battery-Monitor/README.md",
+      "name": "Wireless-Device-Battery-Monitor",
+      "category": "辦公室應用",
+      "original_url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
+      "version_tag": "v1.1.0",
+      "author_updated": "2026-11-19"
+    },
+    "chuanqisun/spaceship": {
+      "pushed_at": "2026-11-20T15:52:59Z",
+      "local_path": "辦公室應用/spaceship/README.md",
+      "name": "spaceship",
+      "category": "辦公室應用",
+      "original_url": "https://github.com/chuanqisun/spaceship",
+      "version_tag": null,
+      "author_updated": "2026-11-20"
+    },
+    "erkamyaman/rust-anything": {
+      "pushed_at": "2026-11-21T21:59:29Z",
+      "local_path": "寫程式/rust-anything/README.md",
+      "name": "rust-anything",
+      "category": "寫程式",
+      "original_url": "https://github.com/erkamyaman/rust-anything",
+      "version_tag": "v3.1.0",
+      "author_updated": "2026-11-21"
+    },
+    "ItsNotRexed/Leonida": {
+      "pushed_at": "2026-11-22T01:19:07Z",
+      "local_path": "寫程式/Leonida/README.md",
+      "name": "Leonida",
+      "category": "寫程式",
+      "original_url": "https://github.com/ItsNotRexed/Leonida",
+      "version_tag": null,
+      "author_updated": "2026-11-22"
+    },
+    "gylive/google-ultra": {
+      "pushed_at": "2026-11-21T15:55:25Z",
+      "local_path": "寫程式/google-ultra/README.md",
+      "name": "google-ultra",
+      "category": "寫程式",
+      "original_url": "https://github.com/gylive/google-ultra",
+      "version_tag": null,
+      "author_updated": "2026-11-21"
+    },
+    "Lemxy/WinRust": {
+      "pushed_at": "2026-11-21T14:46:56Z",
+      "local_path": "寫程式/WinRust/README.md",
+      "name": "WinRust",
+      "category": "寫程式",
+      "original_url": "https://github.com/Lemxy/WinRust",
+      "version_tag": "v0.5.3",
+      "author_updated": "2026-11-21"
+    },
+    "iamajmeena/neonclipping": {
+      "pushed_at": "2026-11-21T22:46:46Z",
+      "local_path": "AI Skill/neonclipping/README.md",
+      "name": "neonclipping",
+      "category": "AI Skill",
+      "original_url": "https://github.com/iamajmeena/neonclipping",
+      "version_tag": "v1.1.0",
+      "author_updated": "2026-11-21"
+    },
+    "sybil-solutions/inference-optimisation-skill": {
+      "pushed_at": "2026-11-16T18:40:08Z",
+      "local_path": "AI Skill/inference-optimisation-skill/README.md",
+      "name": "inference-optimisation-skill",
+      "category": "AI Skill",
+      "original_url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "version_tag": null,
+      "author_updated": "2026-11-16"
+    },
+    "hatsunemiku-ai/google-one-tools": {
+      "pushed_at": "2026-11-21T07:02:02Z",
+      "local_path": "AI Skill/google-one-tools/README.md",
+      "name": "google-one-tools",
+      "category": "AI Skill",
+      "original_url": "https://github.com/hatsunemiku-ai/google-one-tools",
+      "version_tag": null,
+      "author_updated": "2026-11-21"
+    },
+    "bookwjitchieni1986/blender-ai-mcp-addon": {
+      "pushed_at": "2026-11-19T14:44:11Z",
+      "local_path": "AI Agent/blender-ai-mcp-addon/README.md",
+      "name": "blender-ai-mcp-addon",
+      "category": "AI Agent",
+      "original_url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
+      "version_tag": "v1.0.0",
+      "author_updated": "2026-11-19"
     }
   }
 }
