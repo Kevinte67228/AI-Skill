@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-22",
+  "date": "2026-11-29",
   "repos": {
     "nilbuild/developer-roadmap": {
-      "pushed_at": "2026-11-20T16:39:22Z",
+      "pushed_at": "2026-11-27T18:47:20Z",
       "local_path": "辦公室應用/developer-roadmap/README.md",
       "name": "developer-roadmap",
       "category": "辦公室應用",
@@ -11,43 +11,43 @@
       "author_updated": "2023-01-05"
     },
     "public-apis/public-apis": {
-      "pushed_at": "2026-11-20T19:42:29Z",
-      "local_path": "寫程式/public-apis/README.md",
+      "pushed_at": "2026-11-27T19:07:13Z",
+      "local_path": "辦公室應用/public-apis/README.md",
       "name": "public-apis",
-      "category": "寫程式",
+      "category": "辦公室應用",
       "original_url": "https://github.com/public-apis/public-apis",
       "version_tag": null,
-      "author_updated": "2026-11-20"
+      "author_updated": "2026-11-27"
     },
     "freeCodeCamp/freeCodeCamp": {
-      "pushed_at": "2026-11-21T11:22:25Z",
+      "pushed_at": "2026-11-27T12:00:14Z",
       "local_path": "寫程式/freeCodeCamp/README.md",
       "name": "freeCodeCamp",
       "category": "寫程式",
       "original_url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "version_tag": null,
-      "author_updated": "2026-11-21"
+      "author_updated": "2026-11-27"
     },
     "EbookFoundation/free-programming-books": {
-      "pushed_at": "2026-11-21T23:51:56Z",
-      "local_path": "寫程式/free-programming-books/README.md",
+      "pushed_at": "2026-11-27T01:01:33Z",
+      "local_path": "辦公室應用/free-programming-books/README.md",
       "name": "free-programming-books",
-      "category": "寫程式",
+      "category": "辦公室應用",
       "original_url": "https://github.com/EbookFoundation/free-programming-books",
       "version_tag": null,
-      "author_updated": "2026-11-21"
+      "author_updated": "2026-11-27"
     },
     "vinta/awesome-python": {
-      "pushed_at": "2026-11-17T10:02:01Z",
+      "pushed_at": "2026-11-28T23:04:26Z",
       "local_path": "寫程式/awesome-python/README.md",
       "name": "awesome-python",
       "category": "寫程式",
       "original_url": "https://github.com/vinta/awesome-python",
       "version_tag": null,
-      "author_updated": "2026-11-17"
+      "author_updated": "2026-11-28"
     },
     "awesome-selfhosted/awesome-selfhosted": {
-      "pushed_at": "2026-11-17T17:21:32Z",
+      "pushed_at": "2026-11-28T14:55:37Z",
       "local_path": "寫程式/awesome-selfhosted/README.md",
       "name": "awesome-selfhosted",
       "category": "寫程式",
@@ -110,16 +110,16 @@
       "original_url": "https://github.com/antirez/h3.c"
     },
     "openclaw/openclaw": {
-      "pushed_at": "2026-11-22T01:54:27Z",
+      "pushed_at": "2026-11-29T03:07:21Z",
       "local_path": "AI Agent/openclaw/README.md",
       "name": "openclaw",
       "category": "AI Agent",
       "original_url": "https://github.com/openclaw/openclaw",
-      "version_tag": "v2026.11.6",
-      "author_updated": "2026-11-19"
+      "version_tag": "v2026.11.11",
+      "author_updated": "2026-11-29"
     },
     "obra/superpowers": {
-      "pushed_at": "2026-11-03T23:24:58Z",
+      "pushed_at": "2026-11-28T05:13:56Z",
       "local_path": "AI Agent/superpowers/README.md",
       "name": "superpowers",
       "category": "AI Agent",
@@ -272,7 +272,7 @@
       "author_updated": "2026-08-15"
     },
     "mattpocock/skills": {
-      "pushed_at": "2026-11-19T13:35:13Z",
+      "pushed_at": "2026-11-27T17:07:54Z",
       "local_path": "AI Skill/skills/README.md",
       "name": "skills",
       "category": "AI Skill",
@@ -1226,7 +1226,7 @@
       "author_updated": "2026-10-15"
     },
     "morluto/rea": {
-      "pushed_at": "2026-11-22T01:55:53Z",
+      "pushed_at": "2026-11-29T03:05:33Z",
       "local_path": "AI Agent/rea/README.md",
       "name": "rea",
       "category": "AI Agent",
@@ -1710,6 +1710,96 @@
       "original_url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
       "version_tag": "v1.0.0",
       "author_updated": "2026-11-19"
+    },
+    "Leaf82770/windows-mica-backdrop-customizer": {
+      "pushed_at": "2026-11-27T15:26:21Z",
+      "local_path": "辦公室應用/windows-mica-backdrop-customizer/README.md",
+      "name": "windows-mica-backdrop-customizer",
+      "category": "辦公室應用",
+      "original_url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+      "version_tag": "v4.0.5",
+      "author_updated": "2026-11-27"
+    },
+    "quartzdev666/windows-pdf-editor": {
+      "pushed_at": "2026-11-27T15:09:33Z",
+      "local_path": "辦公室應用/windows-pdf-editor/README.md",
+      "name": "windows-pdf-editor",
+      "category": "辦公室應用",
+      "original_url": "https://github.com/quartzdev666/windows-pdf-editor",
+      "version_tag": "v4.0.4",
+      "author_updated": "2026-11-27"
+    },
+    "Marvisak/VIctory": {
+      "pushed_at": "2026-11-25T23:27:48Z",
+      "local_path": "寫程式/VIctory/README.md",
+      "name": "VIctory",
+      "category": "寫程式",
+      "original_url": "https://github.com/Marvisak/VIctory",
+      "version_tag": null,
+      "author_updated": "2026-11-25"
+    },
+    "trustno1-coder/VIctory-NVIDIA": {
+      "pushed_at": "2026-11-29T02:13:34Z",
+      "local_path": "寫程式/VIctory-NVIDIA/README.md",
+      "name": "VIctory-NVIDIA",
+      "category": "寫程式",
+      "original_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "version_tag": "v2026.11.28.03",
+      "author_updated": "2026-11-28"
+    },
+    "fxceless/victory-fork": {
+      "pushed_at": "2026-11-28T13:25:51Z",
+      "local_path": "寫程式/victory-fork/README.md",
+      "name": "victory-fork",
+      "category": "寫程式",
+      "original_url": "https://github.com/fxceless/victory-fork",
+      "version_tag": null,
+      "author_updated": "2026-11-28"
+    },
+    "ProjectLeonida/mandy": {
+      "pushed_at": "2026-11-29T02:22:19Z",
+      "local_path": "寫程式/mandy/README.md",
+      "name": "mandy",
+      "category": "寫程式",
+      "original_url": "https://github.com/ProjectLeonida/mandy",
+      "version_tag": null,
+      "author_updated": "2026-11-29"
+    },
+    "alesha-pro/llm.asm": {
+      "pushed_at": "2026-11-28T18:24:45Z",
+      "local_path": "寫程式/llm.asm/README.md",
+      "name": "llm.asm",
+      "category": "寫程式",
+      "original_url": "https://github.com/alesha-pro/llm.asm",
+      "version_tag": null,
+      "author_updated": "2026-11-28"
+    },
+    "Reukix/Reloc": {
+      "pushed_at": "2026-11-28T17:53:35Z",
+      "local_path": "寫程式/Reloc/README.md",
+      "name": "Reloc",
+      "category": "寫程式",
+      "original_url": "https://github.com/Reukix/Reloc",
+      "version_tag": "v1.0.6",
+      "author_updated": "2026-11-28"
+    },
+    "DeadInternetStudios/100x-engineer-skill": {
+      "pushed_at": "2026-11-28T20:53:45Z",
+      "local_path": "AI Skill/100x-engineer-skill/README.md",
+      "name": "100x-engineer-skill",
+      "category": "AI Skill",
+      "original_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "version_tag": "v0.1.2",
+      "author_updated": "2026-11-28"
+    },
+    "nexu-io/opengame": {
+      "pushed_at": "2026-11-28T19:58:42Z",
+      "local_path": "AI Agent/opengame/README.md",
+      "name": "opengame",
+      "category": "AI Agent",
+      "original_url": "https://github.com/nexu-io/opengame",
+      "version_tag": null,
+      "author_updated": "2026-11-28"
     }
   }
 }

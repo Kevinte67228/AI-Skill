@@ -1,34 +1,16 @@
 {
-  "date": "2026-11-22",
+  "date": "2026-11-29",
   "top_star": [
-    {
-      "name": "build-your-own-x",
-      "full_name": "codecrafters-io/build-your-own-x",
-      "html_url": "https://github.com/codecrafters-io/build-your-own-x",
-      "description": "Master programming by recreating your favorite technologies from scratch.",
-      "stars": 564482,
-      "language": "Markdown",
-      "created_at": "2018-05-09T12:03:18Z",
-      "updated_at": "2026-11-22T01:42:57Z",
-      "pushed_at": "2026-11-19T05:32:02Z",
-      "is_update": true,
-      "previous_local_path": "寫程式/build-your-own-x/README.md",
-      "version": {
-        "tag": null,
-        "published_at": null,
-        "source": null
-      }
-    },
     {
       "name": "public-apis",
       "full_name": "public-apis/public-apis",
       "html_url": "https://github.com/public-apis/public-apis",
       "description": "A collective list of free APIs",
-      "stars": 500657,
+      "stars": 501957,
       "language": "Python",
       "created_at": "2016-03-20T23:49:42Z",
-      "updated_at": "2026-11-22T01:55:48Z",
-      "pushed_at": "2026-11-20T19:42:29Z",
+      "updated_at": "2026-11-29T02:40:35Z",
+      "pushed_at": "2026-11-27T19:07:13Z",
       "is_update": true,
       "previous_local_path": "寫程式/public-apis/README.md",
       "version": {
@@ -42,11 +24,11 @@
       "full_name": "morluto/rea",
       "html_url": "https://github.com/morluto/rea",
       "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "stars": 472853,
+      "stars": 482346,
       "language": "TypeScript",
       "created_at": "2026-04-14T00:51:32Z",
-      "updated_at": "2026-11-22T01:55:41Z",
-      "pushed_at": "2026-11-22T01:55:53Z",
+      "updated_at": "2026-11-29T03:05:28Z",
+      "pushed_at": "2026-11-29T03:05:33Z",
       "is_update": true,
       "previous_local_path": "AI Agent/rea/README.md",
       "version": {
@@ -60,11 +42,11 @@
       "full_name": "freeCodeCamp/freeCodeCamp",
       "html_url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
-      "stars": 459447,
+      "stars": 459710,
       "language": "TypeScript",
       "created_at": "2014-12-24T17:49:19Z",
-      "updated_at": "2026-11-22T01:44:39Z",
-      "pushed_at": "2026-11-21T11:22:25Z",
+      "updated_at": "2026-11-29T02:03:37Z",
+      "pushed_at": "2026-11-27T12:00:14Z",
       "is_update": true,
       "previous_local_path": "寫程式/freeCodeCamp/README.md",
       "version": {
@@ -78,11 +60,11 @@
       "full_name": "EbookFoundation/free-programming-books",
       "html_url": "https://github.com/EbookFoundation/free-programming-books",
       "description": ":books: Freely available programming books",
-      "stars": 402036,
+      "stars": 402427,
       "language": "Python",
       "created_at": "2013-10-11T06:50:37Z",
-      "updated_at": "2026-11-22T01:47:32Z",
-      "pushed_at": "2026-11-21T23:51:56Z",
+      "updated_at": "2026-11-29T02:55:21Z",
+      "pushed_at": "2026-11-27T01:01:33Z",
       "is_update": true,
       "previous_local_path": "寫程式/free-programming-books/README.md",
       "version": {
@@ -96,16 +78,16 @@
       "full_name": "openclaw/openclaw",
       "html_url": "https://github.com/openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "stars": 394997,
+      "stars": 395411,
       "language": "TypeScript",
       "created_at": "2025-11-24T10:16:47Z",
-      "updated_at": "2026-11-22T01:46:56Z",
-      "pushed_at": "2026-11-22T01:54:27Z",
+      "updated_at": "2026-11-29T03:05:43Z",
+      "pushed_at": "2026-11-29T03:07:21Z",
       "is_update": true,
       "previous_local_path": "AI Agent/openclaw/README.md",
       "version": {
-        "tag": "v2026.11.6",
-        "published_at": "2026-11-19T17:26:46Z",
+        "tag": "v2026.11.11",
+        "published_at": "2026-11-29T00:48:37Z",
         "source": "release"
       }
     },
@@ -114,11 +96,11 @@
       "full_name": "nilbuild/developer-roadmap",
       "html_url": "https://github.com/nilbuild/developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
-      "stars": 372514,
+      "stars": 372988,
       "language": "TypeScript",
       "created_at": "2017-03-15T13:45:52Z",
-      "updated_at": "2026-11-22T01:42:41Z",
-      "pushed_at": "2026-11-20T16:39:22Z",
+      "updated_at": "2026-11-29T02:51:28Z",
+      "pushed_at": "2026-11-27T18:47:20Z",
       "is_update": true,
       "previous_local_path": "辦公室應用/developer-roadmap/README.md",
       "version": {
@@ -132,11 +114,11 @@
       "full_name": "awesome-selfhosted/awesome-selfhosted",
       "html_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-      "stars": 339277,
+      "stars": 341452,
       "language": "Unknown",
       "created_at": "2015-06-01T02:33:17Z",
-      "updated_at": "2026-11-22T01:45:57Z",
-      "pushed_at": "2026-11-17T17:21:32Z",
+      "updated_at": "2026-11-29T03:06:15Z",
+      "pushed_at": "2026-11-28T14:55:37Z",
       "is_update": true,
       "previous_local_path": "寫程式/awesome-selfhosted/README.md",
       "version": {
@@ -150,11 +132,11 @@
       "full_name": "vinta/awesome-python",
       "html_url": "https://github.com/vinta/awesome-python",
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
-      "stars": 336286,
+      "stars": 337783,
       "language": "Python",
       "created_at": "2014-06-27T21:00:06Z",
-      "updated_at": "2026-11-22T01:31:39Z",
-      "pushed_at": "2026-11-17T10:02:01Z",
+      "updated_at": "2026-11-29T02:57:54Z",
+      "pushed_at": "2026-11-28T23:04:26Z",
       "is_update": true,
       "previous_local_path": "寫程式/awesome-python/README.md",
       "version": {
@@ -168,49 +150,49 @@
       "full_name": "mattpocock/skills",
       "html_url": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 329804,
+      "stars": 334865,
       "language": "Shell",
       "created_at": "2026-02-03T11:15:53Z",
-      "updated_at": "2026-11-22T01:55:37Z",
-      "pushed_at": "2026-11-19T13:35:13Z",
+      "updated_at": "2026-11-29T03:03:48Z",
+      "pushed_at": "2026-11-27T17:07:54Z",
       "is_update": true,
-      "previous_local_path": "AI Agent/skills/README.md",
+      "previous_local_path": "AI Skill/skills/README.md",
       "version": {
         "tag": "v1.3.2",
         "published_at": "2026-10-29T10:27:41Z",
+        "source": "release"
+      }
+    },
+    {
+      "name": "superpowers",
+      "full_name": "obra/superpowers",
+      "html_url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": 329215,
+      "language": "Shell",
+      "created_at": "2025-10-09T19:45:18Z",
+      "updated_at": "2026-11-29T03:03:25Z",
+      "pushed_at": "2026-11-28T05:13:56Z",
+      "is_update": true,
+      "previous_local_path": "AI Agent/superpowers/README.md",
+      "version": {
+        "tag": "v7.0.2",
+        "published_at": "2026-11-03T22:17:54Z",
         "source": "release"
       }
     }
   ],
   "fast_rising": [
     {
-      "name": "rust-anything",
-      "full_name": "erkamyaman/rust-anything",
-      "html_url": "https://github.com/erkamyaman/rust-anything",
-      "description": "Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java.",
-      "stars": 7452,
+      "name": "VIctory",
+      "full_name": "Marvisak/VIctory",
+      "html_url": "https://github.com/Marvisak/VIctory",
+      "description": "An attempt at running GTA VI on PC",
+      "stars": 14178,
       "language": "Rust",
-      "created_at": "2026-11-16T12:10:36Z",
-      "updated_at": "2026-11-22T01:55:36Z",
-      "pushed_at": "2026-11-21T21:59:29Z",
-      "is_update": false,
-      "previous_local_path": null,
-      "version": {
-        "tag": "v3.1.0",
-        "published_at": "2026-11-21T21:58:09Z",
-        "source": "release"
-      }
-    },
-    {
-      "name": "Leonida",
-      "full_name": "ItsNotRexed/Leonida",
-      "html_url": "https://github.com/ItsNotRexed/Leonida",
-      "description": "Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6",
-      "stars": 5979,
-      "language": "Python",
-      "created_at": "2026-11-20T20:07:13Z",
-      "updated_at": "2026-11-22T01:55:54Z",
-      "pushed_at": "2026-11-22T01:19:07Z",
+      "created_at": "2026-11-23T21:47:25Z",
+      "updated_at": "2026-11-29T03:00:38Z",
+      "pushed_at": "2026-11-25T23:27:48Z",
       "is_update": false,
       "previous_local_path": null,
       "version": {
@@ -220,146 +202,164 @@
       }
     },
     {
-      "name": "Wireless-Device-Battery-Monitor",
-      "full_name": "krisgfx9/Wireless-Device-Battery-Monitor",
-      "html_url": "https://github.com/krisgfx9/Wireless-Device-Battery-Monitor",
-      "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
-      "stars": 5826,
-      "language": "C++",
-      "created_at": "2026-11-16T19:28:29Z",
-      "updated_at": "2026-11-22T01:54:03Z",
-      "pushed_at": "2026-11-22T01:55:30Z",
-      "is_update": false,
-      "previous_local_path": null,
-      "version": {
-        "tag": "v1.1.0",
-        "published_at": "2026-11-19T00:39:20Z",
-        "source": "release"
-      }
-    },
-    {
-      "name": "google-ultra",
-      "full_name": "gylive/google-ultra",
-      "html_url": "https://github.com/gylive/google-ultra",
-      "description": "",
-      "stars": 2601,
-      "language": "Python",
-      "created_at": "2026-11-17T10:21:54Z",
-      "updated_at": "2026-11-22T01:45:58Z",
-      "pushed_at": "2026-11-21T15:55:25Z",
-      "is_update": false,
-      "previous_local_path": null,
-      "version": {
-        "tag": null,
-        "published_at": null,
-        "source": null
-      }
-    },
-    {
-      "name": "blender-ai-mcp-addon",
-      "full_name": "bookwjitchieni1986/blender-ai-mcp-addon",
-      "html_url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
-      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "stars": 2470,
-      "language": "Unknown",
-      "created_at": "2026-11-19T14:43:10Z",
-      "updated_at": "2026-11-22T01:55:49Z",
-      "pushed_at": "2026-11-19T14:44:11Z",
-      "is_update": false,
-      "previous_local_path": null,
-      "version": {
-        "tag": "v1.0.0",
-        "published_at": "2026-11-19T14:44:11Z",
-        "source": "release"
-      }
-    },
-    {
-      "name": "neonclipping",
-      "full_name": "iamajmeena/neonclipping",
-      "html_url": "https://github.com/iamajmeena/neonclipping",
-      "description": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
-      "stars": 1741,
-      "language": "Python",
-      "created_at": "2026-11-19T10:00:43Z",
-      "updated_at": "2026-11-22T01:38:39Z",
-      "pushed_at": "2026-11-21T22:46:46Z",
-      "is_update": false,
-      "previous_local_path": null,
-      "version": {
-        "tag": "v1.1.0",
-        "published_at": "2026-11-21T22:39:28Z",
-        "source": "release"
-      }
-    },
-    {
-      "name": "inference-optimisation-skill",
-      "full_name": "sybil-solutions/inference-optimisation-skill",
-      "html_url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-      "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
-      "stars": 1687,
-      "language": "Python",
-      "created_at": "2026-11-16T18:40:04Z",
-      "updated_at": "2026-11-22T01:54:55Z",
-      "pushed_at": "2026-11-16T18:40:08Z",
-      "is_update": false,
-      "previous_local_path": null,
-      "version": {
-        "tag": null,
-        "published_at": null,
-        "source": null
-      }
-    },
-    {
-      "name": "google-one-tools",
-      "full_name": "hatsunemiku-ai/google-one-tools",
-      "html_url": "https://github.com/hatsunemiku-ai/google-one-tools",
-      "description": "",
-      "stars": 1059,
-      "language": "Python",
-      "created_at": "2026-11-20T22:12:47Z",
-      "updated_at": "2026-11-22T01:54:35Z",
-      "pushed_at": "2026-11-21T07:02:02Z",
-      "is_update": false,
-      "previous_local_path": null,
-      "version": {
-        "tag": null,
-        "published_at": null,
-        "source": null
-      }
-    },
-    {
-      "name": "spaceship",
-      "full_name": "chuanqisun/spaceship",
-      "html_url": "https://github.com/chuanqisun/spaceship",
-      "description": "Steer ideas like a space pilot!",
-      "stars": 1024,
-      "language": "HTML",
-      "created_at": "2026-11-16T14:43:45Z",
-      "updated_at": "2026-11-22T01:10:50Z",
-      "pushed_at": "2026-11-20T15:52:59Z",
-      "is_update": false,
-      "previous_local_path": null,
-      "version": {
-        "tag": null,
-        "published_at": null,
-        "source": null
-      }
-    },
-    {
-      "name": "WinRust",
-      "full_name": "Lemxy/WinRust",
-      "html_url": "https://github.com/Lemxy/WinRust",
-      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-      "stars": 968,
+      "name": "VIctory-NVIDIA",
+      "full_name": "trustno1-coder/VIctory-NVIDIA",
+      "html_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+      "stars": 7163,
       "language": "Rust",
-      "created_at": "2026-11-17T14:27:06Z",
-      "updated_at": "2026-11-22T01:35:52Z",
-      "pushed_at": "2026-11-21T14:46:56Z",
+      "created_at": "2026-11-25T23:35:29Z",
+      "updated_at": "2026-11-29T03:05:12Z",
+      "pushed_at": "2026-11-29T02:13:34Z",
       "is_update": false,
       "previous_local_path": null,
       "version": {
-        "tag": "v0.5.3",
-        "published_at": "2026-11-21T14:47:13Z",
+        "tag": "v2026.11.28.03",
+        "published_at": "2026-11-28T14:37:04Z",
+        "source": "release"
+      }
+    },
+    {
+      "name": "victory-fork",
+      "full_name": "fxceless/victory-fork",
+      "html_url": "https://github.com/fxceless/victory-fork",
+      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+      "stars": 3386,
+      "language": "Rust",
+      "created_at": "2026-11-24T18:02:37Z",
+      "updated_at": "2026-11-29T01:53:20Z",
+      "pushed_at": "2026-11-28T13:25:51Z",
+      "is_update": false,
+      "previous_local_path": null,
+      "version": {
+        "tag": null,
+        "published_at": null,
+        "source": null
+      }
+    },
+    {
+      "name": "mandy",
+      "full_name": "ProjectLeonida/mandy",
+      "html_url": "https://github.com/ProjectLeonida/mandy",
+      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "stars": 3296,
+      "language": "Python",
+      "created_at": "2026-11-23T23:54:39Z",
+      "updated_at": "2026-11-29T03:05:47Z",
+      "pushed_at": "2026-11-29T02:22:19Z",
+      "is_update": false,
+      "previous_local_path": null,
+      "version": {
+        "tag": null,
+        "published_at": null,
+        "source": null
+      }
+    },
+    {
+      "name": "llm.asm",
+      "full_name": "alesha-pro/llm.asm",
+      "html_url": "https://github.com/alesha-pro/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "stars": 3050,
+      "language": "Assembly",
+      "created_at": "2026-11-25T07:28:51Z",
+      "updated_at": "2026-11-29T03:03:28Z",
+      "pushed_at": "2026-11-28T18:24:45Z",
+      "is_update": false,
+      "previous_local_path": null,
+      "version": {
+        "tag": null,
+        "published_at": null,
+        "source": null
+      }
+    },
+    {
+      "name": "opengame",
+      "full_name": "nexu-io/opengame",
+      "html_url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "stars": 3013,
+      "language": "TypeScript",
+      "created_at": "2026-11-25T10:35:45Z",
+      "updated_at": "2026-11-29T03:07:03Z",
+      "pushed_at": "2026-11-28T19:58:42Z",
+      "is_update": false,
+      "previous_local_path": null,
+      "version": {
+        "tag": null,
+        "published_at": null,
+        "source": null
+      }
+    },
+    {
+      "name": "Reloc",
+      "full_name": "Reukix/Reloc",
+      "html_url": "https://github.com/Reukix/Reloc",
+      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "stars": 2731,
+      "language": "Swift",
+      "created_at": "2026-11-25T17:29:48Z",
+      "updated_at": "2026-11-29T03:06:18Z",
+      "pushed_at": "2026-11-28T17:53:35Z",
+      "is_update": false,
+      "previous_local_path": null,
+      "version": {
+        "tag": "v1.0.6",
+        "published_at": "2026-11-28T17:54:27Z",
+        "source": "release"
+      }
+    },
+    {
+      "name": "100x-engineer-skill",
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "stars": 1825,
+      "language": "JavaScript",
+      "created_at": "2026-11-23T11:06:07Z",
+      "updated_at": "2026-11-29T03:05:28Z",
+      "pushed_at": "2026-11-28T20:53:45Z",
+      "is_update": false,
+      "previous_local_path": null,
+      "version": {
+        "tag": "v0.1.2",
+        "published_at": "2026-11-28T20:53:47Z",
+        "source": "release"
+      }
+    },
+    {
+      "name": "windows-mica-backdrop-customizer",
+      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
+      "html_url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+      "stars": 1800,
+      "language": "C#",
+      "created_at": "2026-11-27T15:24:42Z",
+      "updated_at": "2026-11-29T01:59:45Z",
+      "pushed_at": "2026-11-27T15:26:21Z",
+      "is_update": false,
+      "previous_local_path": null,
+      "version": {
+        "tag": "v4.0.5",
+        "published_at": "2026-11-27T15:26:21Z",
+        "source": "release"
+      }
+    },
+    {
+      "name": "windows-pdf-editor",
+      "full_name": "quartzdev666/windows-pdf-editor",
+      "html_url": "https://github.com/quartzdev666/windows-pdf-editor",
+      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+      "stars": 1772,
+      "language": "Python",
+      "created_at": "2026-11-27T15:09:07Z",
+      "updated_at": "2026-11-28T20:46:28Z",
+      "pushed_at": "2026-11-27T15:09:33Z",
+      "is_update": false,
+      "previous_local_path": null,
+      "version": {
+        "tag": "v4.0.4",
+        "published_at": "2026-11-27T15:09:33Z",
         "source": "release"
       }
     }
