@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-20",
   "repos": {
     "nilbuild/developer-roadmap": {
-      "pushed_at": "2026-12-11T23:38:25Z",
+      "pushed_at": "2026-12-18T17:30:58Z",
       "local_path": "辦公室應用/developer-roadmap/README.md",
       "name": "developer-roadmap",
       "category": "辦公室應用",
@@ -11,43 +11,43 @@
       "author_updated": "2023-01-05"
     },
     "public-apis/public-apis": {
-      "pushed_at": "2026-12-11T19:46:46Z",
+      "pushed_at": "2026-12-19T20:31:26Z",
       "local_path": "寫程式/public-apis/README.md",
       "name": "public-apis",
       "category": "寫程式",
       "original_url": "https://github.com/public-apis/public-apis",
       "version_tag": null,
-      "author_updated": "2026-12-11"
+      "author_updated": "2026-12-19"
     },
     "freeCodeCamp/freeCodeCamp": {
-      "pushed_at": "2026-12-13T08:08:31Z",
+      "pushed_at": "2026-12-19T23:34:29Z",
       "local_path": "寫程式/freeCodeCamp/README.md",
       "name": "freeCodeCamp",
       "category": "寫程式",
       "original_url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "version_tag": null,
-      "author_updated": "2026-12-13"
+      "author_updated": "2026-12-19"
     },
     "EbookFoundation/free-programming-books": {
-      "pushed_at": "2026-12-10T03:17:26Z",
+      "pushed_at": "2026-12-17T04:14:19Z",
       "local_path": "寫程式/free-programming-books/README.md",
       "name": "free-programming-books",
       "category": "寫程式",
       "original_url": "https://github.com/EbookFoundation/free-programming-books",
       "version_tag": null,
-      "author_updated": "2026-12-10"
+      "author_updated": "2026-12-17"
     },
     "vinta/awesome-python": {
-      "pushed_at": "2026-12-10T19:51:30Z",
+      "pushed_at": "2026-12-19T14:27:41Z",
       "local_path": "寫程式/awesome-python/README.md",
       "name": "awesome-python",
       "category": "寫程式",
       "original_url": "https://github.com/vinta/awesome-python",
       "version_tag": null,
-      "author_updated": "2026-12-10"
+      "author_updated": "2026-12-19"
     },
     "awesome-selfhosted/awesome-selfhosted": {
-      "pushed_at": "2026-12-11T14:08:06Z",
+      "pushed_at": "2026-12-19T10:32:48Z",
       "local_path": "寫程式/awesome-selfhosted/README.md",
       "name": "awesome-selfhosted",
       "category": "寫程式",
@@ -110,16 +110,16 @@
       "original_url": "https://github.com/antirez/h3.c"
     },
     "openclaw/openclaw": {
-      "pushed_at": "2026-12-13T09:28:02Z",
+      "pushed_at": "2026-12-20T00:32:26Z",
       "local_path": "AI Agent/openclaw/README.md",
       "name": "openclaw",
       "category": "AI Agent",
       "original_url": "https://github.com/openclaw/openclaw",
-      "version_tag": "v2026.12.10",
-      "author_updated": "2026-12-12"
+      "version_tag": "v2026.12.16",
+      "author_updated": "2026-12-19"
     },
     "obra/superpowers": {
-      "pushed_at": "2026-12-12T00:33:23Z",
+      "pushed_at": "2026-12-18T17:52:18Z",
       "local_path": "AI Agent/superpowers/README.md",
       "name": "superpowers",
       "category": "AI Agent",
@@ -272,7 +272,7 @@
       "author_updated": "2026-08-15"
     },
     "mattpocock/skills": {
-      "pushed_at": "2026-12-13T08:57:03Z",
+      "pushed_at": "2026-12-19T13:36:11Z",
       "local_path": "AI Agent/skills/README.md",
       "name": "skills",
       "category": "AI Agent",
@@ -1226,13 +1226,13 @@
       "author_updated": "2026-10-15"
     },
     "morluto/rea": {
-      "pushed_at": "2026-12-13T07:46:58Z",
+      "pushed_at": "2026-12-19T20:33:46Z",
       "local_path": "寫程式/rea/README.md",
       "name": "rea",
       "category": "寫程式",
       "original_url": "https://github.com/morluto/rea",
-      "version_tag": "rea-agents-7.1.0",
-      "author_updated": "2026-12-09"
+      "version_tag": "rea-agents-7.2.0",
+      "author_updated": "2026-12-17"
     },
     "onehumanbeing/esp32-iphone-agent": {
       "pushed_at": "2026-10-17T12:35:10Z",
@@ -1980,6 +1980,96 @@
       "original_url": "https://github.com/sai2fast/zword",
       "version_tag": "v0.2.2",
       "author_updated": "2026-12-13"
+    },
+    "jonathanmuller/NoModem": {
+      "pushed_at": "2026-12-17T09:39:45Z",
+      "local_path": "寫程式/NoModem/README.md",
+      "name": "NoModem",
+      "category": "寫程式",
+      "original_url": "https://github.com/jonathanmuller/NoModem",
+      "version_tag": null,
+      "author_updated": "2026-12-17"
+    },
+    "the-shop/mitnc": {
+      "pushed_at": "2026-12-19T13:25:03Z",
+      "local_path": "寫程式/mitnc/README.md",
+      "name": "mitnc",
+      "category": "寫程式",
+      "original_url": "https://github.com/the-shop/mitnc",
+      "version_tag": null,
+      "author_updated": "2026-12-19"
+    },
+    "anthropics/rattle": {
+      "pushed_at": "2026-12-17T18:59:46Z",
+      "local_path": "AI Skill/rattle/README.md",
+      "name": "rattle",
+      "category": "AI Skill",
+      "original_url": "https://github.com/anthropics/rattle",
+      "version_tag": null,
+      "author_updated": "2026-12-17"
+    },
+    "azakhary/humanoit": {
+      "pushed_at": "2026-12-18T23:24:22Z",
+      "local_path": "AI Skill/humanoit/README.md",
+      "name": "humanoit",
+      "category": "AI Skill",
+      "original_url": "https://github.com/azakhary/humanoit",
+      "version_tag": "v1.1",
+      "author_updated": "2026-12-18"
+    },
+    "SirilLM/siri-llm": {
+      "pushed_at": "2026-12-18T05:50:39Z",
+      "local_path": "AI Skill/siri-llm/README.md",
+      "name": "siri-llm",
+      "category": "AI Skill",
+      "original_url": "https://github.com/SirilLM/siri-llm",
+      "version_tag": null,
+      "author_updated": "2026-12-18"
+    },
+    "stefaniaeth2/uncensored-ai-photo-video-generator": {
+      "pushed_at": "2026-12-18T16:17:03Z",
+      "local_path": "AI Skill/uncensored-ai-photo-video-generator/README.md",
+      "name": "uncensored-ai-photo-video-generator",
+      "category": "AI Skill",
+      "original_url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "version_tag": null,
+      "author_updated": "2026-12-18"
+    },
+    "walidboulanouar/freefall": {
+      "pushed_at": "2026-12-18T07:10:27Z",
+      "local_path": "AI Agent/freefall/README.md",
+      "name": "freefall",
+      "category": "AI Agent",
+      "original_url": "https://github.com/walidboulanouar/freefall",
+      "version_tag": "v0.3.0",
+      "author_updated": "2026-12-17"
+    },
+    "saadkamal/opensky": {
+      "pushed_at": "2026-12-19T17:57:21Z",
+      "local_path": "AI Agent/opensky/README.md",
+      "name": "opensky",
+      "category": "AI Agent",
+      "original_url": "https://github.com/saadkamal/opensky",
+      "version_tag": "v0.9.4",
+      "author_updated": "2026-12-19"
+    },
+    "lymvista/DeskDive": {
+      "pushed_at": "2026-12-20T00:18:09Z",
+      "local_path": "AI Agent/DeskDive/README.md",
+      "name": "DeskDive",
+      "category": "AI Agent",
+      "original_url": "https://github.com/lymvista/DeskDive",
+      "version_tag": "v0.4.0",
+      "author_updated": "2026-12-19"
+    },
+    "nexu-io/opentv": {
+      "pushed_at": "2026-12-19T17:11:57Z",
+      "local_path": "AI Agent/opentv/README.md",
+      "name": "opentv",
+      "category": "AI Agent",
+      "original_url": "https://github.com/nexu-io/opentv",
+      "version_tag": "v0.1.6",
+      "author_updated": "2026-12-19"
     }
   }
 }
