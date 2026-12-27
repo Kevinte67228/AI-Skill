@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-27",
   "repos": {
     "nilbuild/developer-roadmap": {
-      "pushed_at": "2026-12-18T17:30:58Z",
+      "pushed_at": "2026-12-25T08:49:56Z",
       "local_path": "辦公室應用/developer-roadmap/README.md",
       "name": "developer-roadmap",
       "category": "辦公室應用",
@@ -11,31 +11,31 @@
       "author_updated": "2023-01-05"
     },
     "public-apis/public-apis": {
-      "pushed_at": "2026-12-19T20:31:26Z",
-      "local_path": "寫程式/public-apis/README.md",
+      "pushed_at": "2026-12-25T20:22:14Z",
+      "local_path": "辦公室應用/public-apis/README.md",
       "name": "public-apis",
-      "category": "寫程式",
+      "category": "辦公室應用",
       "original_url": "https://github.com/public-apis/public-apis",
       "version_tag": null,
-      "author_updated": "2026-12-19"
+      "author_updated": "2026-12-25"
     },
     "freeCodeCamp/freeCodeCamp": {
-      "pushed_at": "2026-12-19T23:34:29Z",
+      "pushed_at": "2026-12-26T00:43:12Z",
       "local_path": "寫程式/freeCodeCamp/README.md",
       "name": "freeCodeCamp",
       "category": "寫程式",
       "original_url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "version_tag": null,
-      "author_updated": "2026-12-19"
+      "author_updated": "2026-12-26"
     },
     "EbookFoundation/free-programming-books": {
-      "pushed_at": "2026-12-17T04:14:19Z",
-      "local_path": "寫程式/free-programming-books/README.md",
+      "pushed_at": "2026-12-21T23:07:30Z",
+      "local_path": "辦公室應用/free-programming-books/README.md",
       "name": "free-programming-books",
-      "category": "寫程式",
+      "category": "辦公室應用",
       "original_url": "https://github.com/EbookFoundation/free-programming-books",
       "version_tag": null,
-      "author_updated": "2026-12-17"
+      "author_updated": "2026-12-21"
     },
     "vinta/awesome-python": {
       "pushed_at": "2026-12-19T14:27:41Z",
@@ -47,10 +47,10 @@
       "author_updated": "2026-12-19"
     },
     "awesome-selfhosted/awesome-selfhosted": {
-      "pushed_at": "2026-12-19T10:32:48Z",
-      "local_path": "寫程式/awesome-selfhosted/README.md",
+      "pushed_at": "2026-12-25T10:19:04Z",
+      "local_path": "辦公室應用/awesome-selfhosted/README.md",
       "name": "awesome-selfhosted",
-      "category": "寫程式",
+      "category": "辦公室應用",
       "original_url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "version_tag": "1.0.0",
       "author_updated": "2023-08-22"
@@ -110,16 +110,16 @@
       "original_url": "https://github.com/antirez/h3.c"
     },
     "openclaw/openclaw": {
-      "pushed_at": "2026-12-20T00:32:26Z",
+      "pushed_at": "2026-12-27T01:13:41Z",
       "local_path": "AI Agent/openclaw/README.md",
       "name": "openclaw",
       "category": "AI Agent",
       "original_url": "https://github.com/openclaw/openclaw",
-      "version_tag": "v2026.12.16",
-      "author_updated": "2026-12-19"
+      "version_tag": "v2026.12.21",
+      "author_updated": "2026-12-25"
     },
     "obra/superpowers": {
-      "pushed_at": "2026-12-18T17:52:18Z",
+      "pushed_at": "2026-12-25T21:18:50Z",
       "local_path": "AI Agent/superpowers/README.md",
       "name": "superpowers",
       "category": "AI Agent",
@@ -272,10 +272,10 @@
       "author_updated": "2026-08-15"
     },
     "mattpocock/skills": {
-      "pushed_at": "2026-12-19T13:36:11Z",
-      "local_path": "AI Agent/skills/README.md",
+      "pushed_at": "2026-12-23T14:30:54Z",
+      "local_path": "AI Skill/skills/README.md",
       "name": "skills",
-      "category": "AI Agent",
+      "category": "AI Skill",
       "original_url": "https://github.com/mattpocock/skills",
       "version_tag": "v1.3.2",
       "author_updated": "2026-10-29"
@@ -1226,7 +1226,7 @@
       "author_updated": "2026-10-15"
     },
     "morluto/rea": {
-      "pushed_at": "2026-12-19T20:33:46Z",
+      "pushed_at": "2026-12-27T01:13:13Z",
       "local_path": "寫程式/rea/README.md",
       "name": "rea",
       "category": "寫程式",
@@ -1541,13 +1541,13 @@
       "author_updated": "2026-11-14"
     },
     "codecrafters-io/build-your-own-x": {
-      "pushed_at": "2026-11-19T05:32:02Z",
+      "pushed_at": "2026-12-22T06:37:35Z",
       "local_path": "寫程式/build-your-own-x/README.md",
       "name": "build-your-own-x",
       "category": "寫程式",
       "original_url": "https://github.com/codecrafters-io/build-your-own-x",
       "version_tag": null,
-      "author_updated": "2026-11-19"
+      "author_updated": "2026-12-22"
     },
     "huamidev/GestaltX": {
       "pushed_at": "2026-11-14T09:27:55Z",
@@ -2070,6 +2070,96 @@
       "original_url": "https://github.com/nexu-io/opentv",
       "version_tag": "v0.1.6",
       "author_updated": "2026-12-19"
+    },
+    "21ar/open-ui": {
+      "pushed_at": "2026-12-24T03:59:24Z",
+      "local_path": "辦公室應用/open-ui/README.md",
+      "name": "open-ui",
+      "category": "辦公室應用",
+      "original_url": "https://github.com/21ar/open-ui",
+      "version_tag": null,
+      "author_updated": "2026-12-24"
+    },
+    "arezoumarita2-spec/ai-image-video-generators-no-filter": {
+      "pushed_at": "2026-12-24T09:02:45Z",
+      "local_path": "辦公室應用/ai-image-video-generators-no-filter/README.md",
+      "name": "ai-image-video-generators-no-filter",
+      "category": "辦公室應用",
+      "original_url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "version_tag": null,
+      "author_updated": "2026-12-24"
+    },
+    "fursonek/smooth": {
+      "pushed_at": "2026-12-26T19:38:29Z",
+      "local_path": "寫程式/smooth/README.md",
+      "name": "smooth",
+      "category": "寫程式",
+      "original_url": "https://github.com/fursonek/smooth",
+      "version_tag": "v0.6.0",
+      "author_updated": "2026-12-26"
+    },
+    "anomalyco/bloodshot": {
+      "pushed_at": "2026-12-27T00:13:34Z",
+      "local_path": "寫程式/bloodshot/README.md",
+      "name": "bloodshot",
+      "category": "寫程式",
+      "original_url": "https://github.com/anomalyco/bloodshot",
+      "version_tag": "v0.1.1",
+      "author_updated": "2026-12-25"
+    },
+    "context-dot-dev/blood-browser": {
+      "pushed_at": "2026-12-26T22:35:48Z",
+      "local_path": "寫程式/blood-browser/README.md",
+      "name": "blood-browser",
+      "category": "寫程式",
+      "original_url": "https://github.com/context-dot-dev/blood-browser",
+      "version_tag": "v0.1.3",
+      "author_updated": "2026-12-26"
+    },
+    "jualatikah/rob": {
+      "pushed_at": "2026-12-23T14:11:49Z",
+      "local_path": "寫程式/rob/README.md",
+      "name": "rob",
+      "category": "寫程式",
+      "original_url": "https://github.com/jualatikah/rob",
+      "version_tag": null,
+      "author_updated": "2026-12-23"
+    },
+    "whstudio123/ChipCell": {
+      "pushed_at": "2026-12-22T05:55:05Z",
+      "local_path": "寫程式/ChipCell/README.md",
+      "name": "ChipCell",
+      "category": "寫程式",
+      "original_url": "https://github.com/whstudio123/ChipCell",
+      "version_tag": null,
+      "author_updated": "2026-12-22"
+    },
+    "vunokfertoas/codex-jailbreak": {
+      "pushed_at": "2026-12-25T19:49:12Z",
+      "local_path": "AI Skill/codex-jailbreak/README.md",
+      "name": "codex-jailbreak",
+      "category": "AI Skill",
+      "original_url": "https://github.com/vunokfertoas/codex-jailbreak",
+      "version_tag": "v0.1.0",
+      "author_updated": "2026-12-21"
+    },
+    "yetone/alma": {
+      "pushed_at": "2026-12-27T01:08:50Z",
+      "local_path": "AI Agent/alma/README.md",
+      "name": "alma",
+      "category": "AI Agent",
+      "original_url": "https://github.com/yetone/alma",
+      "version_tag": "v0.4.3119",
+      "author_updated": "2026-12-27"
+    },
+    "pingdotgg/t3os": {
+      "pushed_at": "2026-12-27T01:10:03Z",
+      "local_path": "AI Agent/t3os/README.md",
+      "name": "t3os",
+      "category": "AI Agent",
+      "original_url": "https://github.com/pingdotgg/t3os",
+      "version_tag": "v0.0.7",
+      "author_updated": "2026-12-26"
     }
   }
 }
